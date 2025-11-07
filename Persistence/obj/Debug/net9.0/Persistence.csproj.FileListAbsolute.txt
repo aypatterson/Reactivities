@@ -1,0 +1,15 @@
+C:\workspace\dotnet\Reactivities\Persistence\bin\Debug\net9.0\Persistence.deps.json
+C:\workspace\dotnet\Reactivities\Persistence\bin\Debug\net9.0\Persistence.dll
+C:\workspace\dotnet\Reactivities\Persistence\bin\Debug\net9.0\Persistence.pdb
+C:\workspace\dotnet\Reactivities\Persistence\bin\Debug\net9.0\Domain.dll
+C:\workspace\dotnet\Reactivities\Persistence\bin\Debug\net9.0\Domain.pdb
+C:\workspace\dotnet\Reactivities\Persistence\obj\Debug\net9.0\Persistence.csproj.AssemblyReference.cache
+C:\workspace\dotnet\Reactivities\Persistence\obj\Debug\net9.0\Persistence.GeneratedMSBuildEditorConfig.editorconfig
+C:\workspace\dotnet\Reactivities\Persistence\obj\Debug\net9.0\Persistence.AssemblyInfoInputs.cache
+C:\workspace\dotnet\Reactivities\Persistence\obj\Debug\net9.0\Persistence.AssemblyInfo.cs
+C:\workspace\dotnet\Reactivities\Persistence\obj\Debug\net9.0\Persistence.csproj.CoreCompileInputs.cache
+C:\workspace\dotnet\Reactivities\Persistence\obj\Debug\net9.0\Persiste.61C28332.Up2Date
+C:\workspace\dotnet\Reactivities\Persistence\obj\Debug\net9.0\Persistence.dll
+C:\workspace\dotnet\Reactivities\Persistence\obj\Debug\net9.0\refint\Persistence.dll
+C:\workspace\dotnet\Reactivities\Persistence\obj\Debug\net9.0\Persistence.pdb
+C:\workspace\dotnet\Reactivities\Persistence\obj\Debug\net9.0\ref\Persistence.dll
